@@ -31,4 +31,35 @@ In addition, you can wear no armor. In this case you get: 0% arcane failure chan
 Combat is done in two phases, a ranged phase and a melee phase.
 
 ## Ranged Phase
-In the ranged phase, we take into account thrown and ranged weapons. This phase happens before melee combat. 
+In the ranged phase, we take into account thrown and ranged weapons. This phase happens before melee combat. If both combatants are using ammunition weapons, then this phase is a simple shootout to the death. Otherwise, the combatants will get closer to each other each turn, firing and throwing weapons, until they meet and enter melee combat.
+
+### Approaching
+The initial distance between both characters is calculated by finding the longest range weapon in the combat between the two characters, and then selecting a random number between half that value and the max value.  
+The player with the shorter range weapon will then try to approach the other player, moving at a speed equal to what their armor allows each turn. If they have any ranged weapons, like thrown items, they will start throwing or shooting those items when they get in range.  
+Once the distance between the characters is zero, the combat shifts to melee.
+
+## Melee Phase
+The melee phase uses both mainhand and offhand items to attack the other player. This is done by rolling a d20 and adding any applicable bonuses based on weapons. 
+
+### Off Hand Items
+Off hand items can either be weapons or shields. Shields just give bonus defends. Weapons will be used to attack each turn, but have an innate 25% chance to miss unless it has the light weapon property.
+
+### Ranged Weapons
+Ammunition weapons used in melee combat will always have a innate 25% chance to fumble the reload. This balances out the fact that these weapons generally hit several times before melee combat begins.
+
+# Enchantments
+Enchantments are special effects on items that either increase the damage or defense. These do "elemental" damage in addition to the regular physical damage of the item. You can increase any or all of these up to a maximum of 100.
+
+## Enchantment Types
+* Earth
+* Wind
+* Fire
+* Water
+* Light
+* Darkness
+
+## Weapons
+For weapons, every 5 points in an enchantment equals one extra damage of that type. An example for a dagger roll if you had 5 points in Fire would be, 1d4 + 1(fire).
+
+## Armor
+For armor, every 5 points gives you 2.5% resistance to the damage type. So, at max level 100 you can resist 50% of the damage from an element type.
