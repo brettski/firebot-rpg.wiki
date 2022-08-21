@@ -39,10 +39,10 @@ The player with the shorter range weapon will then try to approach the other pla
 Once the distance between the characters is zero, the combat shifts to melee.
 
 ## Melee Phase
-The melee phase uses both mainhand and offhand items to attack the other player. This is done by rolling a d20 and adding any applicable bonuses based on weapons. 
+The melee phase uses both main hand and off hand items to attack the other player. This is done by rolling a d20 and adding any applicable bonuses based on weapons. 
 
 ### Off Hand Items
-Off hand items can either be weapons or shields. Shields just give bonus defends. Weapons will be used to attack each turn, but have an innate 25% chance to miss unless it has the light weapon property.
+Off hand items can either be weapons or shields. Shields just give bonus defense. Weapons will be used to attack each turn, but have an innate 25% chance to miss unless it has the light weapon property.
 
 ### Ranged Weapons
 Ammunition weapons used in melee combat will always have a innate 25% chance to fumble the reload. This balances out the fact that these weapons generally hit several times before melee combat begins.
