@@ -65,4 +65,10 @@ For weapons, every 5 points in an enchantment equals one extra damage of that ty
 For armor, every 5 points gives you 2.5% resistance to the damage type. So, at max level 100 you can resist 50% of the damage from an element type.
 
 # Reinforcement
-For every 1 reinforcement points, an item will gain either +1 damage & 1% chance to hit or +1 armor depending on the item reinforced.
+You can take your gear to the blacksmith, if it is unlocked, to reinforce and improve your gear. Doing so will increase the quality of the item. 
+
+## Weapons
+For weapons, 1 reinforcement point will give an item +1 to hit and +1 damage.
+
+## Armor
+For armor and shields, 1 reinforcement point will give it +1 armor class.
