@@ -22,9 +22,9 @@ All weapons in the game will have at least one weapon property on it. These have
 
 ## Armor Properties
 All armor and shields will have armor properties.
-* Heavy - 50% arcane failure chance, 20ft approach speed, 50% dex bonus to AC, heavy resistances to certain physical damage types.
-* Medium - 30% arcane failure chance, 30ft approach speed, 75% dex bonus to AC, medium resistances to certain physical damage types.
-* Light - 0% arcane failure chance, 40ft approach speed, 100% dex bonus to AC, light resistances to certain physical damage types.  
+* Heavy - 50% arcane failure chance, 20ft approach speed, 0% dex bonus to AC, heavy resistances to certain physical damage types.
+* Medium - 30% arcane failure chance, 30ft approach speed, 50% dex bonus to AC, medium resistances to certain physical damage types.
+* Light - 0% arcane failure chance, 40ft approach speed, 75% dex bonus to AC, light resistances to certain physical damage types.  
 In addition, you can wear no armor. In this case you get: 0% arcane failure chance, 60ft approach speed, 100% dex bonus to AC, and no resistances.
 
 # Combat
