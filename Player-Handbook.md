@@ -59,10 +59,10 @@ Enchantments are special effects on items that either increase the damage or def
 * Darkness
 
 ## Weapons
-For weapons, every 5 points in an enchantment equals one extra damage of that type. An example for a dagger roll if you had 5 points in Fire would be, 1d4 + 1(fire).
+For weapons, every 10 points in an enchantment equals one extra damage of that type. An example for a dagger roll if you had 10 points in Fire would be, 1d4 + 1(fire).
 
 ## Armor
-For armor, every 5 points gives you 2.5% resistance to the damage type. So, at max level 100 you can resist 50% of the damage from an element type.
+For armor, every 10 points gives you 5% resistance to the damage type. So, at max level 100 you can resist 50% of the damage from an element type.
 
 # Reinforcement
 You can take your gear to the blacksmith, if it is unlocked, to reinforce and improve your gear. Doing so will increase the quality of the item. 
