@@ -48,7 +48,7 @@ Off hand items can either be weapons or shields. Shields just give bonus defense
 Ammunition weapons used in melee combat will always have a innate 25% chance to fumble the reload. This balances out the fact that these weapons generally hit several times before melee combat begins.
 
 # Enchantments
-Enchantments are special effects on items that either increase the damage or defense. These do "elemental" damage in addition to the regular physical damage of the item. You can increase any or all of these up to a maximum of 100.
+Enchantments are special effects on items that either increase the damage or defense. These do "elemental" damage in addition to the regular physical damage of the item. You can increase any or all of these.
 
 ## Enchantment Types
 * Earth
@@ -59,10 +59,10 @@ Enchantments are special effects on items that either increase the damage or def
 * Darkness
 
 ## Weapons
-For weapons, every 10 points in an enchantment equals one extra damage of that type. An example for a dagger roll if you had 10 points in Fire would be, 1d4 + 1(fire).
+For weapons, every 1 points in an enchantment equals one extra damage of that type. An example for a dagger roll if you had 1 point in Fire would be, 1d4 + 1(fire).
 
 ## Armor
-For armor, every 10 points gives you 5% resistance to the damage type. So, at max level 100 you can resist 50% of the damage from an element type.
+For armor, every 1 points gives you 1 resistance to the damage type. So, if you had one point in Fire and someone did one point of Fire damage to you, you'd resist the damage.
 
 # Reinforcement
 You can take your gear to the blacksmith, if it is unlocked, to reinforce and improve your gear. Doing so will increase the quality of the item. 
