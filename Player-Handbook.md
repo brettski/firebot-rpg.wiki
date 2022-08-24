@@ -12,13 +12,13 @@ All characters in the game have certain equipment slots they're able to equip it
 ## Weapon Properties
 All weapons in the game will have at least one weapon property on it. These have special effects in combat.
 * Ammunition - This is a ranged weapon which must be reloaded to fire. It has penalties when used in melee combat, but most of the time has tremendous range.
-* Finesse - This weapon will use only DEX for it's hit bonus.
-* Heavy - This weapon will use only STR for it's hit bonus.
+* Finesse - This weapon will use only DEX for it's hit bonus and damage bonus.
+* Heavy - This weapon will use only STR for it's hit bonus and damage bonus.
 * Light - This weapon will ignore the innate chance to miss if it's used in the off hand.
-* Reach - This weapon can be used at short distances in the approach phase.
-* Thrown - This weapon is treated as a ranged weapon, but typically has short range. It does not have penalties in melee combat.
+* Reach - This weapon can be used at short distances in the approach phase. Reach weapons always have a range of 50.
+* Thrown - This weapon is treated as a ranged weapon, but typically has short range. It ignores the usual ranged weapon penalties in melee.
 * Two-handed - This weapon requires both hands to use.
-* Versatile - This weapon will use your highest stat out of STR or DEX for it's hit bonus.
+* Versatile - This weapon will use your highest stat out of STR or DEX for it's hit bonus and damage bonus.
 
 ## Armor Properties
 All armor and shields will have armor properties.
