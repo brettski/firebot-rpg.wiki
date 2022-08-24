@@ -15,7 +15,7 @@ All weapons in the game will have at least one weapon property on it. These have
 * Finesse - This weapon will use only DEX for it's hit bonus.
 * Heavy - This weapon will use only STR for it's hit bonus.
 * Light - This weapon will ignore the innate chance to miss if it's used in the off hand.
-* Reach - This weapon will get one free melee attack at the start of melee combat.
+* Reach - This weapon can be used at short distances in the approach phase.
 * Thrown - This weapon is treated as a ranged weapon, but typically has short range. It does not have penalties in melee combat.
 * Two-handed - This weapon requires both hands to use.
 * Versatile - This weapon will use your highest stat out of STR or DEX for it's hit bonus.
