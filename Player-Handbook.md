@@ -1,5 +1,12 @@
 Firebot RPG was built to be as simple as possible on the front end since it is meant to be played through a chat interface. However, the backend is a deep system of different mechanics that we'll cover here for anyone wanting to dive deep into the game.
 
+# Stats
+There are four main stats in the game, strength, dexterity, intelligence, and health. These are all trained up separately.
+* Strength - Benefits heavy weapons, and partially benefits regular weapons.
+* Dexterity - Benefits finesse weapons, and partially benefits regular weapons.
+* Intelligence - Benefits elemental damage.
+* Health - Determines how many hit points you have.
+
 # Equipment
 
 ## Equipment Slots
