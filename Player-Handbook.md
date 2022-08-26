@@ -91,7 +91,7 @@ In this RPG the things you do have an impact on the world overall and all other 
 ## World Buildings
 The world has several buildings that can be leveled up to help everyone in the world.
 * Blacksmith - Increases the max level of refinements items can have.
-* Tower - Increases the max level of enchantments items can have.
+* Enchanter- Increases the max level of enchantments items can have.
 * Tavern - Immediately boosts happiness by a significant amount.
 * Shipyard - Immediately boosts resources by a significant amount.
 * Guild - Increases the number of jobs that can be taken.
