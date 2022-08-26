@@ -95,3 +95,4 @@ The world has several buildings that can be leveled up to help everyone in the w
 * Tavern - Immediately boosts happiness by a significant amount.
 * Shipyard - Immediately boosts resources by a significant amount.
 * Guild - Increases the number of jobs that can be taken.
+* Field - Increases the max level of attributes when training.
