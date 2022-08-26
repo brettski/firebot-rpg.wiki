@@ -79,3 +79,19 @@ For weapons, 1 reinforcement point will give an item +1 to hit and +1 damage.
 
 ## Armor
 For armor and shields, 1 reinforcement point will give it +1 armor class.
+
+# World
+In this RPG the things you do have an impact on the world overall and all other players playing. Winning combat and doing good deeds will raise the world stats, while losing combat will have negative effects.
+
+## World Stats
+* Happiness - This is how happy the people in the world are right now. The happier they are, the more they'll pay you for jobs.
+* Resources - This is how many resources the world has access to. This has an impact on prices when purchasing things from stores.
+* Research - This is how close the world is to researching new technology. At 100%, a building in the world will be upgraded.
+
+## World Buildings
+The world has several buildings that can be leveled up to help everyone in the world.
+* Blacksmith - Increases the max level of refinements items can have.
+* Tower - Increases the max level of enchantments items can have.
+* Tavern - Immediately boosts happiness by a significant amount.
+* Shipyard - Immediately boosts resources by a significant amount.
+* Guild - Increases the number of jobs that can be taken.
