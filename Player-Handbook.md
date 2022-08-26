@@ -75,7 +75,7 @@ For armor, every 1 points gives you 1 resistance to the damage type. So, if you 
 You can take your gear to the blacksmith, if it is unlocked, to reinforce and improve your gear. Doing so will increase the quality of the item. 
 
 ## Weapons
-For weapons, 1 reinforcement point will give an item +1 to hit and +1 damage.
+For weapons, 1 reinforcement point will give an item +1 to hit.
 
 ## Armor
 For armor and shields, 1 reinforcement point will give it +1 armor class.
