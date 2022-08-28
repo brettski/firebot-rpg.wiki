@@ -94,4 +94,5 @@ The world has several buildings that can be leveled up to help everyone in the w
 * Enchanter- Increases the max level of enchantments items can have.
 * Tavern - Immediately boosts happiness by a significant amount.
 * Shipyard - Immediately boosts resources by a significant amount.
-* Guild - Increases the max level of attributes you can train.
+* Guild - Increases the amount paid by jobs, as well as unlocks new, harder, jobs.
+* Trainer - Increases the limit of stats you can train.
