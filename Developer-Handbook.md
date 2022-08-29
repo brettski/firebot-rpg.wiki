@@ -2,7 +2,8 @@
 This is just a brief guide over several parts of the game to give you an idea of how everything works.
 
 # Monsters
-Monsters are the creatures that the adventurers will meet along the way and be forced to fight. An example of a creature is below along with what each thing does.
+Monsters are the creatures that the adventurers will meet along the way and be forced to fight. An example of a creature is below along with what each thing does.  
+[Aidedd.org](https://www.aidedd.org/dnd-filters/monsters.php)
 
 ## Example Monster
 ```
@@ -30,7 +31,9 @@ Monsters are the creatures that the adventurers will meet along the way and be f
 ```
 
 # Jobs
-Jobs are short adventurers that characters go on to get equipment, money, and fights. The basic structure of a job and what each piece does can be found below. Many of the jobs come from [this generator or others.](https://donjon.bin.sh/fantasy/random/)
+Jobs are short adventurers that characters go on to get equipment, money, and fights. The basic structure of a job and what each piece does can be found below. Many of the jobs come from:  
+[Donjon](https://donjon.bin.sh/fantasy/random/)  
+[D&D Games](https://www.dndnames.com/gm-tools/side-quest-generator.php?moreNames=)  
 
 ## Template Placeholders
 These words are replaced in the template with their appropriate text. This allows us to use the users flavor text in the job text.
