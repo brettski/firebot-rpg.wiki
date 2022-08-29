@@ -1,6 +1,34 @@
 # Developer Guide
 This is just a brief guide over several parts of the game to give you an idea of how everything works.
 
+# Monsters
+Monsters are the creatures that the adventurers will meet along the way and be forced to fight. An example of a creature is below along with what each thing does.
+
+## Example Monster
+```
+{
+	id: 1, (a unique id)
+	difficulty: ['easy'], (the difficulty of this creature)
+	name: 'Wolf', (the name of this creature)
+	equipment: {
+		armor: false, (should it have armor?)
+		title: false, (should it have a title?)
+		characterClass: false, (should it have a class?)
+		potion: false, (should it have a potion?)
+	},
+	bonuses: {
+		str: 0, (This is a percent bonus to str)
+		dex: 20, (This is a percent bonus to dex)
+		int: 0, (This is a percent bonus to int)
+		hp: 0, (This is a percent bonus to hp)
+	},
+	amount: {
+		couple: 'pack of Wolves', (If the monster power level is a little higher than the user, we'll use this name.)
+		many: 'den of Wolves', (If the monster power level is a lot higher than the user, we'll use this name.)
+	},
+},
+```
+
 # Jobs
 Jobs are short adventurers that characters go on to get equipment, money, and fights. The basic structure of a job and what each piece does can be found below. Many of the jobs come from [this generator or others.](https://donjon.bin.sh/fantasy/random/)
 
