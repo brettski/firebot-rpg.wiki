@@ -36,6 +36,7 @@ These words are replaced in the template with their appropriate text. This allow
 ```
 
 ## General Job Guidelines
+These are just general guidelines for jobs. You don't want an easy job giving away legendary loot, for example.
 * Easy - Gives around 20 currency, a basic or rare item. Encounters are usually easy difficulty. World tendency is usually one point.
 * Medium - Gives around 30 currency, a basic, rare, or epic item. Encounters are usually medium difficulty. World tendency is usually 2 points.
 * Hard - Gives around 40 currency, a rare or epic item. Encounters are usually hard difficulty. World tendency is usually 3 points.
