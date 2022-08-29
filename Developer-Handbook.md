@@ -13,7 +13,7 @@ These words are replaced in the template with their appropriate text. This allow
 * #citizenName - Will use the citizen name from the game settings.
 * #currencyName - The name of the selected currency.
 
-### Example Job
+## Example Job
 ```
 {
    id: 1, (A unique ID)
