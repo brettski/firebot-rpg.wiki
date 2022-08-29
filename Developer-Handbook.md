@@ -11,15 +11,15 @@ Jobs are short adventurers that characters go on to get equipment, money, and fi
    encounter: null, (Can be null, a monster id, or a monster difficulty. This is what the player will fight.)
    loot: {
       item: {
-      itemType: 'weapon',
-          rarity: ['basic', 'rare'],
+          itemType: 'weapon', (The type of item they're going to get as a reward.)
+          rarity: ['basic', 'rare'], (The rarity of the item.)
        },
-       money: 20,
+       money: 20, (The amount of money they'll get.)
     },
    world_tendency: {
-      happiness: 1,
-      resources: 0,
-      research: 0,
+      happiness: 1, (How many points are added to the happiness pull for this cycle.)
+      resources: 0, (How many points are added to the resources pull for this cycle.)
+      research: 0, (How many points are added to the research pull for this cycle.)
   },
 }
 ```
