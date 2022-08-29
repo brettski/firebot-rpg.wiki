@@ -4,6 +4,16 @@ This is just a brief guide over several parts of the game to give you an idea of
 # Jobs
 Jobs are short adventurers that characters go on to get equipment, money, and fights. The basic structure of a job and what each piece does can be found below.
 
+## Template Placeholders
+These words are replaced in the template with their appropriate text. This allows us to use the users flavor text in the job text.
+
+* #name - Will use the character name if set, else it'll use the username.
+* #worldName - Will use the name of the world from the game settings.
+* #worldType - Will use the type of the world from game settings.
+* #citizenName - Will use the citizen name from the game settings.
+* #currencyName - The name of the selected currency.
+
+### Example Job
 ```
 {
    id: 1, (A unique ID)
