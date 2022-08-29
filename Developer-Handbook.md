@@ -5,10 +5,10 @@ This is just a brief guide over several parts of the game to give you an idea of
 Jobs are short adventurers that characters go on to get equipment, money, and fights. Here is the basic structure of a job.
 ```
 {
-   id: 1, // This must be unique
-   challenge: 'easy',
-   template: `A friendly monk wanders by and asks for #name's advice. He's thankful and gives #name a weapon from his cart.`,
-   encounter: null,
+   id: 1, (A unique ID)
+   challenge: 'easy', (The challenge rating of this mission.)
+   template: `A friendly monk wanders by and asks for #name's advice. He's thankful and gives #name a weapon from his cart.`, (The text that is output to chat)
+   encounter: null, (Can be null, a monster id, or a monster difficulty. This is what the player will fight.)
    loot: {
       item: {
       itemType: 'weapon',
