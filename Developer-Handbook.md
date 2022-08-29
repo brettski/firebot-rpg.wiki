@@ -2,7 +2,8 @@
 This is just a brief guide over several parts of the game to give you an idea of how everything works.
 
 # Jobs
-Jobs are short adventurers that characters go on to get equipment, money, and fights. Here is the basic structure of a job.
+Jobs are short adventurers that characters go on to get equipment, money, and fights. The basic structure of a job and what each piece does can be found below.
+
 ```
 {
    id: 1, (A unique ID)
@@ -17,9 +18,9 @@ Jobs are short adventurers that characters go on to get equipment, money, and fi
        money: 20, (The amount of money they'll get.)
     },
    world_tendency: {
-      happiness: 1, (How many points are added to the happiness pull for this cycle.)
-      resources: 0, (How many points are added to the resources pull for this cycle.)
-      research: 0, (How many points are added to the research pull for this cycle.)
+      happiness: 1, (How many points are added to the happiness pool for this cycle.)
+      resources: 0, (How many points are added to the resources pool for this cycle.)
+      research: 0, (How many points are added to the research pool for this cycle.)
   },
 }
 ```
