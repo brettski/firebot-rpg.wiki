@@ -5,21 +5,21 @@ This is just a brief guide over several parts of the game to give you an idea of
 Jobs are short adventurers that characters go on to get equipment, money, and fights. Here is the basic structure of a job.
 ```
 {
-        id: 1, // This must be unique
-        challenge: 'easy',
-        template: `A friendly monk wanders by and asks for #name's advice. He's thankful and gives #name a weapon from his cart.`,
-        encounter: null,
-        loot: {
-            item: {
-                itemType: 'weapon',
-                rarity: ['basic', 'rare'],
-            },
-            money: 20,
-        },
-        world_tendency: {
-            happiness: 1,
-            resources: 0,
-            research: 0,
+   id: 1, // This must be unique
+   challenge: 'easy',
+   template: `A friendly monk wanders by and asks for #name's advice. He's thankful and gives #name a weapon from his cart.`,
+   encounter: null,
+   loot: {
+      item: {
+      itemType: 'weapon',
+          rarity: ['basic', 'rare'],
+       },
+       money: 20,
+    },
+   world_tendency: {
+      happiness: 1,
+      resources: 0,
+      research: 0,
   },
 }
 ```
