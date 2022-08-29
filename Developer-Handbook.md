@@ -3,7 +3,8 @@ This is just a brief guide over several parts of the game to give you an idea of
 
 # Jobs
 Jobs are short adventurers that characters go on to get equipment, money, and fights. Here is the basic structure of a job.
-```{
+```
+{
         id: 1, // This must be unique
         challenge: 'easy',
         template: `A friendly monk wanders by and asks for #name's advice. He's thankful and gives #name a weapon from his cart.`,
@@ -19,8 +20,9 @@ Jobs are short adventurers that characters go on to get equipment, money, and fi
             happiness: 1,
             resources: 0,
             research: 0,
-        },
-}```
+  },
+}
+```
 
 # Classes
 Classes have a direct impact on player stats, raising them by a percentage. Below you'll see how much of a boost each level of class can give. Basic classes will give up to a 20% bonus, while legendary will increase stats by up to 40%. When adding new classes, try to follow this for balance purposes. Classes are mostly pulled from [D&D Classes and sub-classes](https://dungeonsdragons.fandom.com/wiki/List_of_Dungeons_%26_Dragons_5th_edition_character_classes)
