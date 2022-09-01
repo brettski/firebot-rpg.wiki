@@ -1,4 +1,5 @@
-Firebot RPG was built to be as simple as possible on the front end since it is meant to be played through a chat interface. However, the backend is a deep system of different mechanics that we'll cover here for anyone wanting to dive deep into the game.
+Firebot RPG was built to be as simple as possible on the front end since it is meant to be played through a chat interface. However, the backend is a deep system of different mechanics that we'll cover here for anyone wanting to dive deep into the game. 
+It's important to note that a lot of the numbers listed in here are adjustable by the person running the bot. The owner can rebalance a lot of the game as they want. So, not all of these numbers may be accurate to your game. These are just the defaults.
 
 # Stats
 There are four main stats in the game, strength, dexterity, intelligence, and health. These are all trained up separately.
