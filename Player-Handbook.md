@@ -33,7 +33,7 @@ All armor and shields will have armor properties.
 * Heavy - 50% arcane failure chance, 30ft approach speed, 25% dex bonus to AC.
 * Medium - 30% arcane failure chance, 40ft approach speed, 50% dex bonus to AC.
 * Light - 0% arcane failure chance, 50ft approach speed, 75% dex bonus to AC.  
-In addition, you can wear no armor. In this case you get: 0% arcane failure chance, 60ft approach speed, 100% dex bonus to AC.
+In addition, monsters can wear no armor. In this case they get: 0% arcane failure chance, 60ft approach speed, 100% dex bonus to AC.
 
 # Combat
 Combat is done in two phases, a ranged phase and a melee phase.
