@@ -3,4 +3,4 @@ Firebot RPG is a RPG game meant to be played via a live stream chat interface. B
 
 ## Table of Contents 
 [Player Handbook](https://github.com/Firebottle/firebot-rpg/wiki/Player-Handbook)
-
+[Developer Handbook](https://github.com/Firebottle/firebot-rpg/wiki/Developer-Handbook)
