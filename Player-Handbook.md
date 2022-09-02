@@ -10,6 +10,9 @@ There are four main stats in the game, strength, dexterity, intelligence, and he
 * Health - Determines how many hit points you have.
 
 
+***
+
+
 # Equipment
 
 ## Equipment Slots
