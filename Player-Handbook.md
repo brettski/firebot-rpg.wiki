@@ -12,6 +12,7 @@ There are four main stats in the game, strength, dexterity, intelligence, and he
 ***
 
 # Equipment
+Equipment is, well, everything you can equip on your character. This is all of the gear that raises your stats, lets you do damage, protects you, and more.
 
 ## Equipment Slots
 All characters in the game have certain equipment slots they're able to equip items to. These slots are:  
@@ -41,7 +42,7 @@ In addition, monsters can wear no armor. In this case they get: 0% arcane failur
 ***
 
 # Combat
-Combat is done in two phases, a ranged phase and a melee phase.
+Combat is done in two phases, a ranged phase and a melee phase. All combat is always fought until one character or the other has zero HP remaining. It is also always fought one on one.
 
 ## Ranged Phase
 In the ranged phase, we take into account thrown and ranged weapons. This phase happens before melee combat. If both combatants are using ammunition weapons, then this phase is a simple shootout to the death. Otherwise, the combatants will get closer to each other each turn, firing and throwing weapons, until they meet and enter melee combat.
@@ -62,8 +63,14 @@ Ammunition weapons used in melee combat will always have a innate 25% chance to 
 
 ***
 
+# Dueling
+Two player characters can fight each other using the dueling system. The dueling system works exactly like regular combat between a player and a monster. All of the same combat rules apply.  
+There is no benefit or penalty to dueling. Players will not lose health, have to pay for healing, or anything else. It's purely meant to be for fun. Although there is nothing stopping people for dueling for money or holding tournaments.
+
+***
+
 # Magic Spells
-Spells function much like regular weapons. The difference being that they generally have a lower physical damage scale and a much higher base elemental damage. The properties on spells work exactly the same as properties on weapons. For example, a spell with the "light" property in the off hand will not suffer offhand penalties.
+Spells function much like regular weapons. The difference being that they generally have a lower physical damage scale and a much higher base elemental damage. The properties on spells work exactly the same as properties on weapons. For example, a spell with the "light" property in the off hand will not suffer offhand penalties. Similarly, "ammunition" spells require spell components and more focus so there is a chance to fail to cast in melee combat.
 
 ## Arcane Failure
 On top of regular penalties, magic also can fail to cast entirely based on the armor being worn by the user. For example, heavy armor causes the user to fail to cast 50% of the time.  
@@ -90,6 +97,9 @@ For weapons, every 1 points in an enchantment equals one extra damage of that ty
 ## Armor
 For armor, every 1 points gives you 1 resistance to the damage type. So, if you had one point in Fire and someone did one point of Fire damage to you, you'd resist the damage.
 
+## Resisting
+Just like elemental damage done with spells, weapon enchantments can also be resisted. Participants will roll 1d20 + int bonus, and if the defender wins then they will take half damage.
+
 ***
 
 # Reinforcement
@@ -108,7 +118,7 @@ In this RPG the things you do have an impact on the world overall and all other 
 
 ## World Stats
 * Happiness - This is how happy the people in the world are right now. The happier they are, the more they'll pay you for jobs.
-* Resources - This is how many resources the world has access to. This has an impact on prices when purchasing things from stores.
+* Resources - This is how many resources the world has access to. This has an impact on prices when purchasing things from stores or healing.
 * Research - This is how close the world is to researching new technology. At 100%, a building in the world will be upgraded.
 
 ## World Buildings
