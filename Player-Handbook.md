@@ -55,6 +55,15 @@ Off hand items can either be weapons or shields. Shields just give bonus defense
 ### Ranged Weapons
 Ammunition weapons used in melee combat will always have a innate 25% chance to fumble the reload. This balances out the fact that these weapons generally hit several times before melee combat begins.
 
+# Magic Spells
+Spells function much like regular weapons. The difference being that they generally have a lower physical damage scale and a much higher base elemental damage. The properties on spells work exactly the same as properties on weapons. For example, a spell with the "light" property in the off hand will not suffer offhand penalties.
+
+## Arcane Failure
+On top of regular penalties, magic also can fail to cast entirely based on the armor being worn by the user. For example, heavy armor causes the user to fail to cast 50% of the time.  
+
+## Resisting
+When you hit an enemy with a spell, they have a chance to resist. This is done with each character rolling 1d20 + int bonus. If the defender wins then they will resist and take half damage. Otherwise, they'll take full damage.
+
 # Enchantments
 Enchantments are special effects on items that either increase the damage or defense. These do "elemental" damage in addition to the regular physical damage of the item. You can increase any or all of these.
 
