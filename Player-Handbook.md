@@ -41,6 +41,39 @@ In addition, monsters can wear no armor. In this case they get: 0% arcane failur
 
 ***
 
+# Enchantments
+Enchantments are special effects on items that either increase the damage or defense. These do "elemental" damage in addition to the regular physical damage of the item. You can increase any or all of these.
+
+## Enchantment Types
+* Earth
+* Wind
+* Fire
+* Water
+* Light
+* Darkness
+
+## Weapons
+For weapons, every 1 points in an enchantment equals one extra damage of that type. An example for a dagger roll if you had 1 point in Fire would be, 1d4 + 1(fire).
+
+## Armor
+For armor, every 1 points gives you 1 resistance to the damage type. So, if you had one point in Fire and someone did one point of Fire damage to you, you'd resist the damage.
+
+## Resisting
+Just like elemental damage done with spells, weapon enchantments can also be resisted. Participants will roll 1d20 + int bonus, and if the defender wins then they will take half damage.
+
+***
+
+# Reinforcement
+You can take your gear to the blacksmith, if it is unlocked, to reinforce and improve your gear. Doing so will increase the quality of the item. 
+
+## Weapons
+For weapons, 1 reinforcement point will give an item +1 to hit.
+
+## Armor
+For armor and shields, 1 reinforcement point will give it +1 armor class.
+
+***
+
 # Combat
 Combat is done in two phases, a ranged phase and a melee phase. All combat is always fought until one character or the other has zero HP remaining. It is also always fought one on one.
 
@@ -77,39 +110,6 @@ On top of regular penalties, magic also can fail to cast entirely based on the a
 
 ## Resisting
 When you hit an enemy with a spell, they have a chance to resist. This is done with each character rolling 1d20 + int bonus. If the defender wins then they will resist and take half damage. Otherwise, they'll take full damage.
-
-***
-
-# Enchantments
-Enchantments are special effects on items that either increase the damage or defense. These do "elemental" damage in addition to the regular physical damage of the item. You can increase any or all of these.
-
-## Enchantment Types
-* Earth
-* Wind
-* Fire
-* Water
-* Light
-* Darkness
-
-## Weapons
-For weapons, every 1 points in an enchantment equals one extra damage of that type. An example for a dagger roll if you had 1 point in Fire would be, 1d4 + 1(fire).
-
-## Armor
-For armor, every 1 points gives you 1 resistance to the damage type. So, if you had one point in Fire and someone did one point of Fire damage to you, you'd resist the damage.
-
-## Resisting
-Just like elemental damage done with spells, weapon enchantments can also be resisted. Participants will roll 1d20 + int bonus, and if the defender wins then they will take half damage.
-
-***
-
-# Reinforcement
-You can take your gear to the blacksmith, if it is unlocked, to reinforce and improve your gear. Doing so will increase the quality of the item. 
-
-## Weapons
-For weapons, 1 reinforcement point will give an item +1 to hit.
-
-## Armor
-For armor and shields, 1 reinforcement point will give it +1 armor class.
 
 ***
 
