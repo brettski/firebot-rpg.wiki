@@ -9,9 +9,7 @@ There are four main stats in the game, strength, dexterity, intelligence, and he
 * Intelligence - Benefits elemental damage.
 * Health - Determines how many hit points you have.
 
-
 ***
-
 
 # Equipment
 
@@ -40,6 +38,7 @@ All armor and shields will have armor properties.
 * Light - 0% arcane failure chance, 50ft approach speed, 75% dex bonus to AC.  
 In addition, monsters can wear no armor. In this case they get: 0% arcane failure chance, 60ft approach speed, 100% dex bonus to AC.
 
+***
 
 # Combat
 Combat is done in two phases, a ranged phase and a melee phase.
@@ -61,6 +60,7 @@ Off hand items can either be weapons or shields. Shields just give bonus defense
 ### Ranged Weapons
 Ammunition weapons used in melee combat will always have a innate 25% chance to fumble the reload. This balances out the fact that these weapons generally hit several times before melee combat begins.
 
+***
 
 # Magic Spells
 Spells function much like regular weapons. The difference being that they generally have a lower physical damage scale and a much higher base elemental damage. The properties on spells work exactly the same as properties on weapons. For example, a spell with the "light" property in the off hand will not suffer offhand penalties.
@@ -71,6 +71,7 @@ On top of regular penalties, magic also can fail to cast entirely based on the a
 ## Resisting
 When you hit an enemy with a spell, they have a chance to resist. This is done with each character rolling 1d20 + int bonus. If the defender wins then they will resist and take half damage. Otherwise, they'll take full damage.
 
+***
 
 # Enchantments
 Enchantments are special effects on items that either increase the damage or defense. These do "elemental" damage in addition to the regular physical damage of the item. You can increase any or all of these.
@@ -89,6 +90,7 @@ For weapons, every 1 points in an enchantment equals one extra damage of that ty
 ## Armor
 For armor, every 1 points gives you 1 resistance to the damage type. So, if you had one point in Fire and someone did one point of Fire damage to you, you'd resist the damage.
 
+***
 
 # Reinforcement
 You can take your gear to the blacksmith, if it is unlocked, to reinforce and improve your gear. Doing so will increase the quality of the item. 
@@ -99,6 +101,7 @@ For weapons, 1 reinforcement point will give an item +1 to hit.
 ## Armor
 For armor and shields, 1 reinforcement point will give it +1 armor class.
 
+***
 
 # World
 In this RPG the things you do have an impact on the world overall and all other players playing. Winning combat and doing good deeds will raise the world stats, while losing combat will have negative effects.
