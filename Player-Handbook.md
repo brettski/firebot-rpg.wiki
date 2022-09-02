@@ -63,7 +63,7 @@ Just like elemental damage done with spells, weapon enchantments can also be res
 
 ***
 
-# Reinforcement
+# Reinforcements
 You can take your gear to the blacksmith, if it is unlocked, to reinforce and improve your gear. Doing so will increase the quality of the item. 
 
 ## Weapons
