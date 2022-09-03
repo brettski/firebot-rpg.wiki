@@ -19,3 +19,7 @@ Getting custom scripts running in Firebot is easy, just follow these steps:
 10. Done! The game should now show up in the Games tab of Firebot. Once activated, the commands for the game will show up in the system commands of firebot.
 
 Enjoy!
+
+# Updating
+1. Go to [the releases](https://github.com/Firebottle/firebot-rpg/releases/latest) and find the latest version.
+2. Overwrite the old script file with the new one. 
