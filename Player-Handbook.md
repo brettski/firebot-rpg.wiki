@@ -14,7 +14,11 @@ It's important to note that a lot of the numbers listed in here are adjustable b
 * !rpg duel [challenge] [username] - Challenges a user to a duel.
 * !rpg duel accept - Accepts a duel when a user is challenged.
 
+
+
 ***
+
+
 
 # Stats
 There are four main stats in the game, strength, dexterity, intelligence, and health. These are all trained up separately.
