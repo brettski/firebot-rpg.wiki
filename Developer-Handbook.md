@@ -1,6 +1,16 @@
 # Developer Guide
 This is just a brief guide over several parts of the game to give you an idea of how everything works.
 
+# Building
+## Dev:  
+1. `npm run build:dev`  
+2. Automatically copies the compiled .js to Firebot's scripts folder.  
+  
+##Release:  
+1. `npm run build`  
+2. Copy .js from `/dist`
+
+
 # Monsters
 Monsters are the creatures that the adventurers will meet along the way and be forced to fight. An example of a creature is below along with what each thing does.  
 [Aidedd.org](https://www.aidedd.org/dnd-filters/monsters.php)
