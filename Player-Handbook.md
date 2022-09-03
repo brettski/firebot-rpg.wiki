@@ -33,6 +33,8 @@ All characters in the game have certain equipment slots they're able to equip it
 * Main Hand (main) - The main hand slot for weapons.
 * Off Hand (off) - The off hand slot, for weapons or shields.
 * Armor - The armor slot, which contains a full set of whatever armor you're wearing.
+* Class - Your character's class.
+* Title - Your character's title.
 * Backpack - The backpack slot is a temporary slot. When you get loot, it will go to your backpack for you to review if you want to equip it. _If you get another item, the previous item in the backpack will be discarded. It only holds one item._
 
 ## Weapon Properties
