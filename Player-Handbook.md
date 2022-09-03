@@ -1,6 +1,18 @@
 Firebot RPG was built to be as simple as possible on the front end since it is meant to be played through a chat interface. However, the backend is a deep system of different mechanics that we'll cover here for anyone wanting to dive deep into the game. 
 It's important to note that a lot of the numbers listed in here are adjustable by the person running the bot. The owner can rebalance a lot of the game as they want. So, not all of these numbers may be accurate to your game. These are just the defaults.
 
+# Commands
+* !rpg - Shows commands you can run.
+* !rpg world - Shows the current stats of the world.
+* !rpg stats [slot] - Shows the stats of an item in a specific slot.'
+* !rpg name [name] - Allows users to rename their characters.
+* !rpg equip [slot] - Equips the item in a user's backpack into a slot on their character.
+* !rpg job - Sends the character to do a job.
+* !rpg enchanter [slot] [element] - Enchants an item in a slot with a level of a specific element.
+* !rpg blacksmith [slot] - Refines an item in a slot.
+* !rpg trainer [attribute] - Trains an attribute on the character.
+* !rpg duel [challenge] [username] - Challenges a user to a duel.
+* !rpg duel accept - Accepts a duel when a user is challenged.
 
 # Stats
 There are four main stats in the game, strength, dexterity, intelligence, and health. These are all trained up separately.
