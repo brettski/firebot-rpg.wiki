@@ -2,12 +2,12 @@
 This is just a brief guide over several parts of the game to give you an idea of how everything works.
 
 # Building
-## Dev:  
-1. `npm run build:dev`  
-2. Automatically copies the compiled .js to Firebot's scripts folder.  
+## Dev
+1. Run `npm run build:dev`  
+2. This will automatically build and copy the script to the firebot scripts folder.
   
-## Release:  
-1. `npm run build`  
+## Release
+1. Run `npm run build`  
 2. Copy .js from `/dist`
 
 
