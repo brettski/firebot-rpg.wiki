@@ -5,7 +5,7 @@ Firebot RPG is a RPG game meant to be played via a live stream chat interface. B
 [Player Handbook](https://github.com/Firebottle/firebot-rpg/wiki/Player-Handbook)  
 [Developer Handbook](https://github.com/Firebottle/firebot-rpg/wiki/Developer-Handbook)
 
-# Installation (Requires Firebot v5.54 or greater)
+# Installation
 Getting custom scripts running in Firebot is easy, just follow these steps:
 1. Go to [the releases](https://github.com/Firebottle/firebot-rpg/releases/latest) and find the latest version.
 2. Download "Firebot-RPG.js" from the assets, this file contains the entire game.
