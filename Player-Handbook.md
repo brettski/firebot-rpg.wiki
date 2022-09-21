@@ -15,6 +15,14 @@ It's important to note that a lot of the numbers listed in here are adjustable b
 * !rpg duel accept - Accepts a duel when a user is challenged.
 
 ***
+# How do I start?
+
+1. Run "!rpg job" to start getting gear and money. You'll lose a lot at first until you get some armor and weapons, but don't worry! Every adventurer has to start somewhere.
+2. When you find gear, remember your backpack only holds one item! So, do something with it right away if you want to keep it. You can do this by using the "!rpg equip [SLOT]" command.
+3. Continue to do this as the job command becomes available to you! This is the core game loop. As buildings upgrade in the world, more commands will become available. 
+4. Never be afraid to try any of the commands! If you type one in wrong, it will tell you how to use it correctly.
+
+***
 
 # Stats
 There are four main stats in the game, strength, dexterity, intelligence, and health. These are all trained up separately.
