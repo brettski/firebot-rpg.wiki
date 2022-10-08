@@ -22,4 +22,7 @@ Enjoy!
 
 # Updating
 1. Go to [the releases](https://github.com/Firebottle/firebot-rpg/releases/latest) and find the latest version.
-2. Overwrite the old script file with the new one. 
+2. Go into Firebot and click "File" in the top right of the app.
+3. Go to "Open Data Folder".
+4. This opens the folder with your firebot data. Double click the scripts folder.
+2. Overwrite the old firebot rpg script file with the new one. 
