@@ -26,9 +26,9 @@ It's important to note that a lot of the numbers listed in here are adjustable b
 
 # Stats
 There are four main stats in the game, strength, dexterity, intelligence, and health. These are all trained up separately.
-* Strength - Benefits heavy weapons, and partially benefits regular weapons.
-* Dexterity - Benefits finesse weapons, and partially benefits regular weapons.
-* Intelligence - Benefits elemental damage.
+* Strength - Benefits heavy weapons, benefits bludgeoning weapons, and partially benefits regular weapons.
+* Dexterity - Benefits finesse weapons, benefits piercing weapons, and partially benefits regular weapons.
+* Intelligence - Benefits elemental damage and spells.
 * Health - Determines how many hit points you have.
 
 ***
@@ -83,7 +83,7 @@ For weapons, every 1 points in an enchantment equals one extra damage of that ty
 For armor, every 1 points gives you 1 resistance to the damage type. So, if you had one point in Fire and someone did one point of Fire damage to you, you'd resist the damage.
 
 ## Resisting
-Just like elemental damage done with spells, weapon enchantments can also be resisted. Participants will roll 1d20 + int bonus, and if the defender wins then they will take half damage.
+Just like elemental damage done with spells, weapon enchantments can also be negated.
 
 ***
 
@@ -133,7 +133,7 @@ Spells function much like regular weapons. The difference being that they genera
 On top of regular penalties, magic also can fail to cast entirely based on the armor being worn by the user. For example, heavy armor causes the user to fail to cast 50% of the time.  
 
 ## Resisting
-When you hit an enemy with a spell, they have a chance to resist. This is done with each character rolling 1d20 + int bonus. If the defender wins then they will resist and take half damage. Otherwise, they'll take full damage.
+When you hit an enemy with a spell, they have a chance to resist. The defender will need to roll 1d20+int bonus and overcome the spell DC (default 8) plus the attackers int bonus. If the spell is resisted, it will do zero damage.
 
 ***
 
