@@ -1,22 +1,35 @@
 # Developer Guide
-This is just a brief guide over several parts of the game to give you an idea of how everything works.
+
+This is just a brief guide to several parts of the game to give you an idea of how everything works.
 
 # Building
+
 ## Dev
-1. Run `npm run build:dev`  
-2. This will automatically build and copy the script to the firebot scripts folder.
-  
+
+1. Run `npm run build:dev` (works correctly on Windows only)
+1. This will automatically build and copy the script to the firebot scripts folder.
+
 ## Release
+
 1. Run `npm run build`  
-2. Copy .js from `/dist`
+1. Copy Firebot-RPG.js from `/dist`
+
+## Other
+
+1. Run `npm run validate`
+1. Checks linting and bundles the js file.
+1. Firebot-RPG.js is available in `/dist`
 
 
 # Monsters
-Monsters are the creatures that the adventurers will meet along the way and be forced to fight. An example of a creature is below along with what each thing does.  
+
+Monsters are the creatures that the adventurers will meet along the way and be forced to fight. An example of a creature is below along with what each thing does.
+
 [Aidedd.org](https://www.aidedd.org/dnd-filters/monsters.php)
 
 ## Example Monster
-```
+
+```js
 {
 	id: 1, (a unique id)
 	difficulty: ['easy'], (the difficulty of this creature)
@@ -41,21 +54,25 @@ Monsters are the creatures that the adventurers will meet along the way and be f
 ```
 
 # Jobs
-Jobs are short adventurers that characters go on to get equipment, money, and fights. The basic structure of a job and what each piece does can be found below. Many of the jobs come from:  
+
+Jobs are short adventures that characters undertake to obtain equipment, money, and engage in fights. The basic structure of a job and what each piece does are outlined below. Many of the jobs come from:
+ 
 [Donjon](https://donjon.bin.sh/fantasy/random/)  
 [D&D Games](https://www.dndnames.com/gm-tools/side-quest-generator.php?moreNames=)  
 
 ## Template Placeholders
-These words are replaced in the template with their appropriate text. This allows us to use the users flavor text in the job text.
 
-* #name - Will use the character name if set, else it'll use the username.
-* #worldName - Will use the name of the world from the game settings.
-* #worldType - Will use the type of the world from game settings.
-* #citizenName - Will use the citizen name from the game settings.
-* #currencyName - The name of the selected currency.
+These words are replaced in the template with their corresponding text. This allows us to use the user's flavor text in the job text.
+
+- `#name` - Will use the character name if set; otherwise, it'll use the username.
+- `#worldName` - Will use the world name from the game settings.
+- `#worldType` - Will use the world type from game settings.
+- `#citizenName` - Will use the citizen name from the game settings.
+- `#currencyName` - The name of the selected Firebot currency.
 
 ## Example Job
-```
+
+```js
 {
    id: 1, (A unique ID)
    challenge: 'easy', (The challenge rating of this mission.)
@@ -77,23 +94,27 @@ These words are replaced in the template with their appropriate text. This allow
 ```
 
 ## General Job Guidelines
-These are just general guidelines for jobs. You don't want an easy job giving away legendary loot, for example.
-* Easy - Gives around 20 currency, a basic or rare item. Encounters are usually easy difficulty. World tendency is usually one point.
-* Medium - Gives around 30 currency, a basic, rare, or epic item. Encounters are usually medium difficulty. World tendency is usually 2 points.
-* Hard - Gives around 40 currency, a rare or epic item. Encounters are usually hard difficulty. World tendency is usually 3 points.
-* Legendary - Gives around 50 currency, an epic or legendary item. Encounters are legendary difficulty. World tendency is usually 4 points.
+
+These are general guidelines for jobs. You don't want an easy job to give away legendary loot, for example.
+
+- **Easy** - Gives around 20 currency, a basic or rare item. Encounters are usually easy difficulty. World tendency is usually one point.
+- **Medium** - Gives around 30 currency, a basic, rare, or epic item. Encounters are usually medium difficulty. World tendency is usually 2 points.
+- **Hard** - Gives around 40 currency, a rare or epic item. Encounters are usually hard difficulty. World tendency is usually 3 points.
+- **Legendary** - Gives around 50 currency, an epic or legendary item. Encounters are legendary difficulty. World tendency is usually 4 points.
 
 # Classes
-Classes have a direct impact on player stats, raising them by a percentage. Below you'll see how much of a boost each level of class can give. Basic classes will give up to a 20% bonus, while legendary will increase stats by up to 40%. When adding new classes, try to follow this for balance purposes. Classes are mostly pulled from [D&D Classes and sub-classes](https://dungeonsdragons.fandom.com/wiki/List_of_Dungeons_%26_Dragons_5th_edition_character_classes)
 
-* Basic = 25 bonus points
-* Rare = 30 bonus points
-* Epic = 35 bonus points
-* Legendary = 40 bonus points
+Classes directly affect player stats, increasing them by a percentage. Below you'll see how much of a boost each class level can provide. Basic classes provide up to a 20% bonus, while legendary classes increase stats by up to 40%. When adding new classes, try to follow this for balance purposes. Classes are mostly pulled from [D&D Classes and sub-classes](https://dungeonsdragons.fandom.com/wiki/List_of_Dungeons_%26_Dragons_5th_edition_character_classes)
+
+- Basic = 25 bonus points
+- Rare = 30 bonus points
+- Epic = 35 bonus points
+- Legendary = 40 bonus points
 
 # Titles
-Titles work similar to classes and provide a state boost, raising them by a percentage. These raise stats to a lesser degree than the chosen class. Titles are mostly pulled from [GM Binder](https://www.gmbinder.com/share/-L6RzsJoT6g0Bn8rwTkn)
-* Basic = 5 bonus points
-* Rare = 10 bonus points
-* Epic = 15 bonus points
-* Legendary = 20 bonus points
+
+Titles work similarly to classes and provide a state boost, increasing the state by a percentage. These raise stats to a lesser degree than the chosen class. Titles are mostly pulled from [GM Binder](https://www.gmbinder.com/share/-L6RzsJoT6g0Bn8rwTkn)
+- Basic = 5 bonus points
+- Rare = 10 bonus points
+- Epic = 15 bonus points
+- Legendary = 20 bonus points
