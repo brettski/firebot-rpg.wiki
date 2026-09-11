@@ -151,6 +151,14 @@ Two player characters can fight each other using the dueling system. The dueling
 
 There is no benefit or penalty to dueling. Players will not lose health, have to pay for healing, or face any other consequences. It's purely meant to be for fun. However, nothing stops people from dueling for money or holding tournaments.
 
+## Start a duel
+
+`!rpg duel challenge @twich_user_name`
+
+## Accept a duel challenge
+
+`!rpg duel accept`
+
 ---
 
 # Magic Spells
