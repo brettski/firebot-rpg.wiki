@@ -31,24 +31,24 @@ Monsters are the creatures that the adventurers will meet along the way and be f
 
 ```js
 {
-	id: 1, (a unique id)
-	difficulty: ['easy'], (the difficulty of this creature)
-	name: 'Wolf', (the name of this creature)
+	id: 1, // (a unique id)
+	difficulty: ['easy'], // (the difficulty of this creature)
+	name: 'Wolf', // (the name of this creature)
 	equipment: {
-		armor: false, (should it have armor?)
-		title: false, (should it have a title?)
-		characterClass: false, (should it have a class?)
-		potion: false, (should it have a potion?)
+		armor: false, // (should it have armor?)
+		title: false, // (should it have a title?)
+		characterClass: false, // (should it have a class?)
+		potion: false, // (should it have a potion?)
 	},
 	bonuses: {
-		str: 0, (This is a percent bonus to str)
-		dex: 20, (This is a percent bonus to dex)
-		int: 0, (This is a percent bonus to int)
-		hp: 0, (This is a percent bonus to hp)
+		str: 0, // (This is a percent bonus to str)
+		dex: 20, // (This is a percent bonus to dex)
+		int: 0, // (This is a percent bonus to int)
+		hp: 0, // (This is a percent bonus to hp)
 	},
 	amount: {
-		couple: 'pack of Wolves', (If the monster power level is a little higher than the user, we'll use this name.)
-		many: 'den of Wolves', (If the monster power level is a lot higher than the user, we'll use this name.)
+		couple: 'pack of Wolves', // (If the monster power level is a little higher than the user, we'll use this name.)
+		many: 'den of Wolves', // (If the monster power level is a lot higher than the user, we'll use this name.)
 	},
 },
 ```
@@ -74,21 +74,21 @@ These words are replaced in the template with their corresponding text. This all
 
 ```js
 {
-   id: 1, (A unique ID)
-   challenge: 'easy', (The challenge rating of this mission.)
-   template: `A friendly monk wanders by and asks for #name's advice. He's thankful and gives #name a weapon from his cart.`, (The text that is output to chat)
-   encounter: null, (Can be null, a monster id, or a monster difficulty. This is what the player will fight.)
+   id: 1, // (A unique ID)
+   challenge: 'easy', // (The challenge rating of this mission.)
+   template: `A friendly monk wanders by and asks for #name's advice. He's thankful and gives #name a weapon from his cart.`, // (The text that is output to chat)
+   encounter: null, // (Can be null, a monster id, or a monster difficulty. This is what the player will fight.)
    loot: {
       item: {
-          itemType: 'weapon', (The type of item they're going to get as a reward.)
-          rarity: ['basic', 'rare'], (The rarity of the item.)
+          itemType: 'weapon', // (The type of item they're going to get as a reward.)
+          rarity: ['basic', 'rare'], // (The rarity of the item.)
        },
-       money: 20, (The amount of money they'll get.)
+       money: 20, // (The amount of money they'll get.)
     },
    world_tendency: {
-      happiness: 1, (How many points are added to the happiness pool for this cycle.)
-      resources: 0, (How many points are added to the resources pool for this cycle.)
-      research: 0, (How many points are added to the research pool for this cycle.)
+      happiness: 1, // (How many points are added to the happiness pool for this cycle.)
+      resources: 0, // (How many points are added to the resources pool for this cycle.)
+      research: 0, // (How many points are added to the research pool for this cycle.)
   },
 }
 ```
