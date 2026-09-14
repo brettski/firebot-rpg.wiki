@@ -111,6 +111,24 @@ Classes directly affect player stats, increasing them by a percentage. Below you
 - Epic = 35 bonus points
 - Legendary = 40 bonus points
 
+## Guild trials
+
+Guild trials allow players to earn classes. A guild can reward a player with a class at a tier based on the Guild's level. The player requests a trial from the guild, and the guild produces a monster based on the tier requested with a class of the same tier. If the player wins the battle, the class goes into their backpack to be equipped, if desired. The class is NOT known prior to the battle. The trial fee is spent regardless of whether the player wins. Because of the impact of classes on a player's stats, the trial price is intentionally high. 
+
+### How the cost is calculated
+
+fee = (player highest stat - 9) * (Trial Base Cost) * (tier multiplier) * (calculateShopCost())
+
+
+Before the shop cost adjustment, the default values for Guild tiers are:
+
+| tier      | raw fee @ stat 10 | min    | raw as % of floor | crossover stat |
+|-----------|-------------------|--------|--------------------|----------------|
+| basic     | 125               | 500    | 25.0%              | 13             |
+| rare      | 250               | 2,000  | 12.5%              | 17             |
+| epic      | 500               | 6,000  | 8.3%               | 21             |
+| legendary | 875               | 15,000 | 5.8%               | 26             |
+
 # Titles
 
 Titles work similarly to classes and provide a state boost, increasing the state by a percentage. These raise stats to a lesser degree than the chosen class. Titles are mostly pulled from [GM Binder](https://www.gmbinder.com/share/-L6RzsJoT6g0Bn8rwTkn)
