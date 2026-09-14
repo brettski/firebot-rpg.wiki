@@ -183,6 +183,8 @@ You can change your character's class by paying a fee to the guild for a Guild T
 
 Once requested and the fee is paid, the guild will outfit a monster with a class at the requested tier. If you beat the monster, its class is transferred to your backpack. It's up to you whether you want to equip the new class.
 
+A guild building must exist to provide the trials. The guild must be at the proper level to provide higher-tier classes. Use the command: `!rpg guild trial` to see the available class tiers for your character.
+
 ---
 
 # World
