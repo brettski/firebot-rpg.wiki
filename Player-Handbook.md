@@ -14,7 +14,7 @@ It's important to note that many of the numbers listed here are adjustable by th
 - **!rpg trainer [attribute]** - Trains an attribute on the character.
 - **!rpg duel [challenge] [username]** - Challenges a user to a duel.
 - **!rpg duel accept** - Accepts a duel when a user is challenged.
-- **!rpg guild trial ** - Shows available trials and their costs.
+- **!rpg guild trial** - Shows available trials and their costs.
 - **!rpg guild trial [tier]** - Request a trial from the guild at tier level.
 
 ---
