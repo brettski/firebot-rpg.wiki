@@ -201,9 +201,9 @@ In this RPG, your actions influence the entire world and other players. Winning 
 
 The world has several buildings that can be upgraded to help everyone in the world.
 
-* **Blacksmith** - Increases the maximum level of refinements items can have.
+* **Blacksmith** - Increases the maximum level of refinement items can have.
 * **Enchanter**- Increases the maximum level of enchantments items can have.
 * **Tavern** - Immediately and significantly boosts happiness.
 * **Shipyard** - Immediately boosts resources by a large amount.
-* **Guild** - Increases the amount paid by jobs and unlocks new, harder jobs.
+* **Guild** - Increases the amount paid by jobs, unlocks new, harder jobs, and provides trials to earn new classes.
 * **Trainer** - Increases the limit on the stats you can train.
