@@ -14,6 +14,8 @@ It's important to note that many of the numbers listed here are adjustable by th
 - **!rpg trainer [attribute]** - Trains an attribute on the character.
 - **!rpg duel [challenge] [username]** - Challenges a user to a duel.
 - **!rpg duel accept** - Accepts a duel when a user is challenged.
+- **!rpg guild trial ** - Shows available trials and their costs.
+- **!rpg guild trial [tier]** - Request a trial from the guild at tier level.
 
 ---
 
@@ -56,7 +58,7 @@ All characters in the game have certain equipment slots they're able to equip it
 
 All weapons in the game will have at least one weapon property on it. These have special effects in combat.
 
-- **Ammunition** - This is a ranged weapon which must be reloaded to fire. It has penalties when used in melee combat, but most of the time has tremendous range.
+- **Ammunition** - This is a ranged weapon that must be reloaded to fire. It has penalties when used in melee combat, but most of the time has tremendous range.
 - **Finesse** - This weapon will use only **DEX** for its hit bonus and damage bonus.
 - **Heavy** - This weapon will use only **STR** for its hit bonus and damage bonus.
 - **Light** - This weapon will ignore the innate chance to miss if it's used in the off-hand.
@@ -135,7 +137,7 @@ Once the distance between the characters is zero, the combat shifts to melee.
 
 The melee phase uses both main-hand and off-hand items to attack the other player. This is done by rolling a d20 and adding any applicable weapon bonuses. 
 
-### Off Hand Items
+### Off-Hand Items
 
 Off-hand items can be either weapons or shields. Shields provide a bonus to defense. Weapons are used to attack each turn but have an innate 25% chance to miss unless they have the light weapon property.
 
@@ -172,6 +174,14 @@ Besides regular penalties, magic may entirely fail to cast depending on the wear
 ## Resisting
 
 When you hit an enemy with a spell, they might resist. The defender rolls 1d20 + their INT bonus to beat the spell DC (default 8) plus the attacker's INT bonus. If they succeed, the spell causes no damage.
+
+---
+
+# Changing Character Class
+
+You can change your character's class by paying a fee to the guild for a Guild Trial. `!rpg guild trial [tier]`.
+
+Once requested and the fee is paid, the guild will outfit a monster with a class at the requested tier. If you beat the monster, its class is transferred to your backpack. It's up to you whether you want to equip the new class.
 
 ---
 
