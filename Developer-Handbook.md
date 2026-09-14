@@ -6,7 +6,7 @@ This is just a brief guide to several parts of the game to give you an idea of h
 
 ## Dev
 
-1. Run `npm run build:dev` (works correctly on Windows only)
+1. Run `npm run build:dev`
 1. This will automatically build and copy the script to the firebot scripts folder.
 
 ## Release
