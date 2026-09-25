@@ -184,12 +184,13 @@ Classes aren't found as loot. They're earned in the guild's trial ring.
     chatter42: !rpg guild trial
     Firebot:   @chatter42, guild trial prices (in coins): basic 1375; rare 2750; epic locked (guild 5); legendary locked (guild 7).
     chatter42: !rpg guild trial rare
-    Firebot:   @chatter42, Brambleshanks paid 2750 coins and entered the trial ring against a Hobgoblin bearing the Berserker class. Brambleshanks won in 6 rounds. The guild recognises them as a Berserker -- claim it with !rpg equip class.
+    Firebot:   @chatter42, Brambleshanks paid 2750 coins and entered the trial ring against a Hobgoblin bearing the Berserker class. Brambleshanks won in 6 rounds. The guild recognizes them as a Berserker -- claim it with !rpg equip class.
     chatter42: !rpg equip class
 
 1. **Check the prices** with `!rpg guild trial`. The price depends on how strong your character is.
-2. **Enter the ring** with `!rpg guild trial [tier]`: `basic`, `rare`, `epic` or `legendary`. You fight a champion wearing a class of that tier.
-3. **Claim your class** with `!rpg equip class` if you win.
+1. **Enter the ring** with `!rpg guild trial [tier]`: `basic`, `rare`, `epic` or `legendary`. You fight a champion wearing a class of that tier.
+1. **View the class** with `!rpg stats backpack`
+1. **Claim your class** with `!rpg equip class` if you win.
 
 Higher tiers unlock as the guild is upgraded. A new world has to upgrade its guild once before any trials open.
 
