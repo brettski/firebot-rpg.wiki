@@ -189,7 +189,7 @@ Classes aren't found as loot. They're earned in the guild's trial ring.
 
 1. **Check the prices** with `!rpg guild trial`. The price depends on how strong your character is.
 1. **Enter the ring** with `!rpg guild trial [tier]`: `basic`, `rare`, `epic` or `legendary`. You fight a champion wearing a class of that tier.
-1. **View the class** with `!rpg stats backpack`
+1. **View the class details** with `!rpg stats backpack`
 1. **Claim your class** with `!rpg equip class` if you win.
 
 Higher tiers unlock as the guild is upgraded. A new world has to upgrade its guild once before any trials open.
