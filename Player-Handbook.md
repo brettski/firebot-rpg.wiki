@@ -177,13 +177,23 @@ When you hit an enemy with a spell, they might resist. The defender rolls 1d20 +
 
 ---
 
-# Changing Character Class
+# The Guild Trial
 
-You can change your character's class by paying a fee to the guild for a Guild Trial. `!rpg guild trial [tier]`.
+Classes aren't found as loot. They're earned in the guild's trial ring.
 
-Once requested and the fee is paid, the guild will outfit a monster with a class at the requested tier. If you beat the monster, its class is transferred to your backpack. It's up to you whether you want to equip the new class.
+    chatter42: !rpg guild trial
+    Firebot:   @chatter42, guild trial prices (in coins): basic 1375; rare 2750; epic locked (guild 5); legendary locked (guild 7).
+    chatter42: !rpg guild trial rare
+    Firebot:   @chatter42, Brambleshanks paid 2750 coins and entered the trial ring against a Hobgoblin bearing the Berserker class. Brambleshanks won in 6 rounds. The guild recognises them as a Berserker -- claim it with !rpg equip class.
+    chatter42: !rpg equip class
 
-A guild building must exist to provide the trials. The guild must be at the proper level to provide higher-tier classes. Use the command: `!rpg guild trial` to see the available class tiers for your character.
+1. **Check the prices** with `!rpg guild trial`. The price depends on how strong your character is.
+2. **Enter the ring** with `!rpg guild trial [tier]`: `basic`, `rare`, `epic` or `legendary`. You fight a champion wearing a class of that tier.
+3. **Claim your class** with `!rpg equip class` if you win.
+
+Higher tiers unlock as the guild is upgraded. A new world has to upgrade its guild once before any trials open.
+
+**Before you enter:** the fee is kept win or lose, and a won class replaces whatever is in your backpack.
 
 ---
 
@@ -205,5 +215,5 @@ The world has several buildings that can be upgraded to help everyone in the wor
 * **Enchanter**- Increases the maximum level of enchantments items can have.
 * **Tavern** - Immediately and significantly boosts happiness.
 * **Shipyard** - Immediately boosts resources by a large amount.
-* **Guild** - Increases the amount paid by jobs, unlocks new, harder jobs, and provides trials to earn new classes.
+* **Guild** - Increases the amount paid by jobs, unlocks new, harder jobs, and provides [trials to earn new classes](#the-guild-trial).
 * **Trainer** - Increases the limit on the stats you can train.
