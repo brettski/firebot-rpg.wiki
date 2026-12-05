@@ -5,7 +5,7 @@ It's important to note that many of the numbers listed here are adjustable by th
 
 - **!rpg** - Shows commands you can run.
 - **!rpg world** - Shows the current stats of the world.
-- **!rpg stats [slot]** - Shows the stats of an item in a specific slot.'
+- **!rpg stats [slot]** - Shows the stats of an item in a specific slot.
 - **!rpg name [name]** - Allows users to rename their characters.
 - **!rpg equip [slot]** - Equips the item in a user's backpack into a slot on their character.
 - **!rpg job** - Sends the character to do a job.
@@ -56,7 +56,7 @@ All characters in the game have certain equipment slots they're able to equip it
 
 ## Weapon Properties
 
-All weapons in the game will have at least one weapon property on it. These have special effects in combat.
+All weapons in the game will have at least one weapon property. These have special effects in combat.
 
 - **Ammunition** - This is a ranged weapon that must be reloaded to fire. It has penalties when used in melee combat, but most of the time has tremendous range.
 - **Finesse** - This weapon will use only **DEX** for its hit bonus and damage bonus.
@@ -72,7 +72,7 @@ All weapons in the game will have at least one weapon property on it. These have
 All armor and shields will have armor properties.
 - **Heavy** - 50% arcane failure chance, 30ft approach speed, 25% DEX bonus to AC.
 - **Medium** - 30% arcane failure chance, 40ft approach speed, 50% DEX bonus to AC.
-- **Light** - 0% arcane failure chance, 50ft approach speed, 75% Dex bonus to AC.  
+- **Light** - 0% arcane failure chance, 50ft approach speed, 75% DEX bonus to AC.  
 
 In addition, monsters can wear no armor. In this case, they get: 0% arcane failure chance, 60ft approach speed, 100% DEX bonus to AC.
 
@@ -105,17 +105,17 @@ Just like elemental damage done with spells, weapon enchantments can also be neg
 
 ---
 
-# Reinforcements
+# Refinements
 
-You can take your gear to the blacksmith, if unlocked, to reinforce and improve your gear. This increases the item's quality. 
+You can take your gear to the blacksmith, if unlocked, to refine and improve your gear. This increases the item's quality. 
 
 ## Weapons
 
-For weapons, 1 reinforcement point will give an item +1 to hit.
+For weapons, 1 refinement point will give an item +1 to hit.
 
 ## Armor
 
-For armor and shields, 1 reinforcement point will give +1 to armor class.
+For armor and shields, 1 refinement point will give +1 to armor class.
 
 ---
 
@@ -155,7 +155,7 @@ There is no benefit or penalty to dueling. Players will not lose health, have to
 
 ## Start a duel
 
-`!rpg duel challenge @twich_user_name`
+`!rpg duel challenge @twitch_user_name`
 
 ## Accept a duel challenge
 
@@ -165,7 +165,7 @@ There is no benefit or penalty to dueling. Players will not lose health, have to
 
 # Magic Spells
 
-Spells operate similarly to standard weapons, primarily differing in their damage profile. They tend to have lower physical damage but significantly higher elemental damage at their core. The properties assigned to spells function identically to those on weapons; for instance, a spell with the "light" property in the off hand will not incur offhand penalties. Additionally, "ammunition" spells necessitate spell components and increased focus, which can lead to casting failures during melee combat.
+Spells operate similarly to standard weapons, primarily differing in their damage profile. They tend to have lower physical damage but significantly higher elemental damage at their core. The properties assigned to spells function identically to those on weapons; for instance, a spell with the "light" property in the off-hand will not incur off-hand penalties. Additionally, "ammunition" spells necessitate spell components and increased focus, which can lead to casting failures during melee combat.
 
 ## Arcane Failure
 
@@ -213,7 +213,7 @@ In this RPG, your actions influence the entire world and other players. Winning 
 The world has several buildings that can be upgraded to help everyone in the world.
 
 * **Blacksmith** - Increases the maximum level of refinement items can have.
-* **Enchanter**- Increases the maximum level of enchantments items can have.
+* **Enchanter** - Increases the maximum level of enchantments items can have.
 * **Tavern** - Immediately and significantly boosts happiness.
 * **Shipyard** - Immediately boosts resources by a large amount.
 * **Guild** - Increases the amount paid by jobs, unlocks new, harder jobs, and provides [trials to earn new classes](#the-guild-trial).
